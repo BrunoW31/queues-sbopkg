@@ -1,0 +1,6 @@
+gspell
+libgedit-amtk
+libgedit-gtksourceview
+tepl
+libpeas 
+gedit
